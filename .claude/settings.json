@@ -1,13 +1,34 @@
 {
+  "enabledPlugins": {
+    "equity-research@claude-for-financial-services": true,
+    "crypto-spot-futures-analyzer@crypto-spot-futures-analyzer-marketplace": true,
+    "stockportfolio@stockportfolio": true,
+    "finance-tutor@mechami-plugins": true
+  },
   "extraKnownMarketplaces": {
     "claude-for-financial-services": {
       "source": {
         "source": "github",
         "repo": "anthropics/financial-services"
       }
+    },
+    "crypto-spot-futures-analyzer-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "keycustodian09-spec/crypto-spot-futures-analyzer"
+      }
+    },
+    "stockportfolio": {
+      "source": {
+        "source": "github",
+        "repo": "avisre/stockportfolio-claude-plugin"
+      }
+    },
+    "mechami-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "mechamis/mechami-plugins"
+      }
     }
-  },
-  "enabledPlugins": {
-    "equity-research@claude-for-financial-services": true
   }
 }
